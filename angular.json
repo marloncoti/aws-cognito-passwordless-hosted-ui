@@ -22,7 +22,9 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+              "src/silent-renew.html",
+              "src/silent-renew.html"
             ],
             "styles": [
               "src/styles.css"
@@ -88,5 +90,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "0ee2bd99-0366-4156-96ca-73067cbdb92c"
   }
 }
